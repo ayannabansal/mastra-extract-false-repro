@@ -1,0 +1,9 @@
+{
+  "name": "mastra-extract-false-repro",
+  "version": "1.0.0",
+  "description": "Reproduction: @mastra/rag runs an extractor when its extract option is set to false",
+  "type": "module",
+  "private": true,
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": { "@mastra/rag": "2.8.2" }
+}
